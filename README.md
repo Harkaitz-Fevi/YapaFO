@@ -1,4 +1,4 @@
-# 🏠 Pisukide
+# Pisukide
 
 Pisu partekatuetan bizi diren unibertsitateko ikasleentzako web aplikazioa: zereginak, gastuak eta pisuaren antolaketa leku bakarrean.
 
